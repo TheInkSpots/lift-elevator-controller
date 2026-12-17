@@ -1,5 +1,7 @@
 # lift-elevator-controller
 # GAME DESIGN DOCUMENT: SHAFT-90
+<img width="2547" height="1272" alt="image" src="https://github.com/user-attachments/assets/99993fd0-58a9-4f68-ac6e-0a430c643b7f" />
+<img width="2553" height="1257" alt="image" src="https://github.com/user-attachments/assets/97bcc8d3-a65a-4c14-957d-aaffd4bf3656" />
 
 **Working Title:** *SHAFT-90*
 
