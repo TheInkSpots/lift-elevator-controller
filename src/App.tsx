@@ -372,6 +372,7 @@ export const App: React.FC = () => {
           snapshot={snapshot}
           mode={currentSlot.mode}
           policy={currentSlot.policy}
+          speed={speed}
           notes={currentSlot.notes}
           onChangeNotes={(val) => updateCurrentSlot({ notes: val })}
         />
